@@ -1,6 +1,6 @@
 # Raggen7 PC Kontroll (PC Control)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest)** · v6.32.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest)** · v6.41.0
 
 ![Raggen7 PC Kontroll, screenshot 1](bilder/rutenett.webp)
 
