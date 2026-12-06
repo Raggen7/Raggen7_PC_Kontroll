@@ -2,6 +2,8 @@
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest)** · v6.41.3
 
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/pckontroll_manual.html)
+
 ![Raggen7 PC Kontroll, screenshot 1](bilder/rutenett.webp)
 
 🇳🇴 Norsk · 🇬🇧 [English below](#english)
