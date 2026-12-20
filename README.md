@@ -1,6 +1,6 @@
 # Raggen7 PC Kontroll (PC Control)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest)** · v6.41.5
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_PC_Kontroll/releases/latest)** · v6.44.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/pckontroll.mp4)
 
@@ -17,6 +17,7 @@ Sjekk sikkerheten, rydd plass, se hva som bruker kreftene og test nettet, uten �
 - Hurtigsjekk av sikkerheten: oppstart, ukjente programmer, forbindelser og åpne porter
 - Rydd plass, avinstaller programmer og oppdater det som henger etter
 - Forklaring på krasj og uventede omstarter
+- Raske svar: har programmene kjente sikkerhetshull, hvem har konto, hva deles, hvor stopper nettet
 - Live målere for prosessor, grafikk, minne og nett
 - Mål farten på internett og NAS, via kabel og Wi-Fi
 - Skjulte Windows-verktøy samlet, med risiko merket
@@ -48,6 +49,7 @@ Check security, free up space, see what is using your resources and test your ne
 - Quick security check: startup items, unknown programs, connections and open ports
 - Free up space, uninstall programs and update what is outdated
 - Explanations for crashes and unexpected restarts
+- Quick answers: known security holes in your programs, user accounts, shared folders, where the connection stops
 - Live meters for processor, graphics, memory and network
 - Measure internet and NAS speed, over cable and Wi-Fi
 - Hidden Windows tools in one place, with risk clearly marked
